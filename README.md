@@ -4,7 +4,7 @@ Control every request in Chrome via Puppeteer.
 
 This is a proof of concept to see where I can integrate an LLM into the request / response cycle. Everything about this project is experimental, insecure and potentially dangerous.
 
-If someone has asked you to run this software, please close this application immediately. Please do not enter any personal information or passwords.
+**If someone has asked you to run this software, please close this application immediately. Please do not enter any personal information or passwords.**
 
 Not affiliated with any employer or product.
 
@@ -13,7 +13,7 @@ Not affiliated with any employer or product.
 Run with default settings (Google/Gemini for text and images):
 
 ```bash
-npx interceptium
+node index.js
 ```
 
 ## Requirements
@@ -24,17 +24,6 @@ npx interceptium
 ## Environment Variables
 
 Place in a `.env` file at project root or export via your shell for any keys that you might need.
-
-## CLI Usage
-
-```
-npx interceptium [options]
-```
-
-Common options:
-
-- --hostname, -H Default: 127.0.0.1
-- --port, -p Default: 3001
 
 ## How It Works
 
